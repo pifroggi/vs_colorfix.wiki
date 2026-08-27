@@ -8,9 +8,9 @@ You can also use pip for this and only do manual dependency installation: `pip i
 
 ## 2. Install Dependencies
 
-* [vs-mlrt with NCNN, DirectML, or TensorRT](https://github.com/AmusementClub/vs-mlrt) *(optional GPU backends for Wavelet Color Fix)*
-* `pip install cuda-python` *(optional GPU backends for Wavelet Color Fix)*
-* [vapoursynth-ATWT](https://github.com/yuygfgg/Vapoursynth-ATWT) *(optional CPU backend for Wavelet Color Fix)*
+* [vsncnn (for NCNN), vsort (for DirectML), vstrt (for TensorRT)](https://github.com/AmusementClub/vs-mlrt) *(optional GPU backends for Wavelet and Guided Color Fix)*
+* [vsov](https://github.com/AmusementClub/vs-mlrt) *(optional CPU backend for Guided Color Fix)*
+* [atwt](https://github.com/yuygfgg/Vapoursynth-ATWT) *(optional CPU backend for Wavelet Color Fix)*
 * [vszip](https://github.com/dnjulek/vapoursynth-zip) *(optional speed boost for Average Color Fix)*
 
 > [!TIP]
